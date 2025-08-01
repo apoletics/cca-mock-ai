@@ -1,0 +1,1202 @@
+[
+    {
+        "question": "What is the primary role of Cilium in Kubernetes environments?",
+        "options": {
+            "A": "Managing container orchestration",
+            "B": "Connecting, securing, and observing Kubernetes clusters",
+            "C": "Providing storage solutions for pods",
+            "D": "Automating Kubernetes cluster deployment"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which component of Cilium is responsible for IP Address Management (IPAM) in Kubernetes?",
+        "options": {
+            "A": "Hubble",
+            "B": "Cilium Agent",
+            "C": "IPAM Controller",
+            "D": "Cilium Operator"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "What does Cilium's datapath model primarily rely on for efficient packet processing?",
+        "options": {
+            "A": "iptables",
+            "B": "eBPF",
+            "C": "Docker bridges",
+            "D": "Linux bridges"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium component runs on each node to enforce network policies and manage the datapath?",
+        "options": {
+            "A": "Cilium Operator",
+            "B": "Hubble Relay",
+            "C": "Cilium Agent",
+            "D": "Cluster Mesh Controller"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "What is a key responsibility of the Cilium Operator?",
+        "options": {
+            "A": "Collecting network observability data",
+            "B": "Managing cluster-wide resources like IPAM and secrets",
+            "C": "Enforcing network policies at the node level",
+            "D": "Providing a UI for network monitoring"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "In Cilium, what is the basis of the identity-based network security model?",
+        "options": {
+            "A": "Pod IP addresses",
+            "B": "Pod labels and Kubernetes identities",
+            "C": "Node names",
+            "D": "Namespace IP ranges"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How do Cilium Network Policies differ from Kubernetes Network Policies in terms of protocol support?",
+        "options": {
+            "A": "Cilium policies only support Layer 3/4, while Kubernetes policies support Layer 7",
+            "B": "Cilium policies support Layer 7 (HTTP, gRPC), while Kubernetes policies are limited to Layer 3/4",
+            "C": "Both support the same set of protocols",
+            "D": "Kubernetes policies support eBPF-based filtering, Cilium does not"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is a policy enforcement mode in Cilium that allows all traffic by default unless explicitly denied?",
+        "options": {
+            "A": "Deny-all",
+            "B": "Default-deny",
+            "C": "Default-allow",
+            "D": "Audit mode"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "Which part of a Cilium Network Policy specifies the pods or endpoints the policy applies to?",
+        "options": {
+            "A": "rules",
+            "B": "endpointSelector",
+            "C": "ingress/egress",
+            "D": "policyTypes"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What advantage does Cilium's identity-based security model provide over IP-based models?",
+        "options": {
+            "A": "Simpler configuration with static IPs",
+            "B": "Policies remain valid even if pod IPs change",
+            "C": "Lower resource consumption",
+            "D": "Support for non-Kubernetes workloads only"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is a key benefit of using the Gateway API over traditional Ingress in Cilium Service Mesh?",
+        "options": {
+            "A": "Gateway API is deprecated, while Ingress is actively maintained",
+            "B": "Gateway API provides a role-oriented (infrastructure, tenant) model for routing",
+            "C": "Ingress supports more protocols than Gateway API",
+            "D": "Gateway API requires sidecar proxies, ensuring better security"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which architecture in Cilium Service Mesh eliminates the need for per-pod proxy containers?",
+        "options": {
+            "A": "Sidecar-based",
+            "B": "Proxyless",
+            "C": "Sidecarless",
+            "D": "Bare-metal"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "What is a common use case for Cilium Service Mesh?",
+        "options": {
+            "A": "Managing Kubernetes node storage",
+            "B": "Securing and observability of service-to-service communication",
+            "C": "Automating Kubernetes cluster scaling",
+            "D": "Backing up pod data"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium encrypt traffic in transit within the service mesh?",
+        "options": {
+            "A": "Using TLS between sidecars or via eBPF-based encryption",
+            "B": "Only through Kubernetes Secrets",
+            "C": "By encrypting the entire node filesystem",
+            "D": "Cilium does not support traffic encryption"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the purpose of using Ingress or Gateway API in Cilium Service Mesh?",
+        "options": {
+            "A": "To manage egress traffic from the cluster to external networks",
+            "B": "To route external traffic into services within the Kubernetes cluster",
+            "C": "To encrypt internal service-to-service communication",
+            "D": "To monitor network latency between pods"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which tool is primarily used for network observability in Cilium?",
+        "options": {
+            "A": "Prometheus",
+            "B": "Grafana",
+            "C": "Hubble",
+            "D": "Fluentd"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "How can you enable Layer 7 protocol visibility in Cilium?",
+        "options": {
+            "A": "By deploying additional sidecar proxies for each pod",
+            "B": "Using Hubble with eBPF-based protocol parsing",
+            "C": "By configuring iptables rules to log Layer 7 traffic",
+            "D": "Layer 7 visibility is not supported in Cilium"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which command would you use to access Hubble's command-line interface for monitoring network traffic?",
+        "options": {
+            "A": "cilium hubble",
+            "B": "hubble observe",
+            "C": "kubectl get hubble",
+            "D": "hubble dashboard"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is a key capability of the Hubble UI?",
+        "options": {
+            "A": "Deploying Cilium agents on nodes",
+            "B": "Visualizing network flows and policy enforcement",
+            "C": "Configuring BGP routes",
+            "D": "Managing Kubernetes namespaces"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium CLI command is used to install Cilium in a Kubernetes cluster?",
+        "options": {
+            "A": "cilium deploy",
+            "B": "cilium install",
+            "C": "kubectl apply -f cilium.yaml",
+            "D": "cilium init"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How can you verify the status of the Cilium deployment using the CLI?",
+        "options": {
+            "A": "cilium status",
+            "B": "cilium check",
+            "C": "cilium verify",
+            "D": "cilium inspect"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What does the 'cilium connectivity test' command primarily do?",
+        "options": {
+            "A": "Tests connectivity between Cilium operators and the API server",
+            "B": "Verifies network connectivity between pods and services in the cluster",
+            "C": "Checks internet connectivity for all nodes",
+            "D": "Tests BGP peering with external routers"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the main purpose of Cilium Cluster Mesh?",
+        "options": {
+            "A": "To merge multiple Kubernetes clusters into a single control plane",
+            "B": "To enable network connectivity and service discovery across multiple Kubernetes clusters",
+            "C": "To back up cluster data across regions",
+            "D": "To manage node scaling across clusters"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cluster Mesh facilitate load balancing across clusters?",
+        "options": {
+            "A": "By centralizing all cluster traffic through a single load balancer",
+            "B": "By syncing service endpoints between clusters and using eBPF for traffic distribution",
+            "C": "By disabling Kubernetes services in favor of Cluster Mesh services",
+            "D": "Cluster Mesh does not support cross-cluster load balancing"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is a benefit of using Cluster Mesh for multi-cluster environments?",
+        "options": {
+            "A": "Reduced network latency between clusters",
+            "B": "Simplified service discovery without external DNS",
+            "C": "Automatic cluster failover",
+            "D": "Elimination of the need for Cilium agents in secondary clusters"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the role of eBPF in Cilium?",
+        "options": {
+            "A": "eBPF is used for managing Kubernetes secrets",
+            "B": "eBPF enables efficient, dynamic datapath programming for networking and security",
+            "C": "eBPF replaces the Kubernetes API server in Cilium deployments",
+            "D": "eBPF is only used for logging in Cilium"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is a key benefit of eBPF-based platforms over iptables-based platforms in Cilium?",
+        "options": {
+            "A": "eBPF has higher latency due to dynamic processing",
+            "B": "eBPF supports only Layer 3/4 filtering, while iptables supports Layer 7",
+            "C": "eBPF allows for more granular, programmatic traffic control with lower overhead",
+            "D": "iptables is more flexible for dynamic policy updates"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "Which of the following is a primary advantage of eBPF in Cilium?",
+        "options": {
+            "A": "Requires rebooting nodes to apply policy changes",
+            "B": "Enables in-kernel processing without modifying kernel source code",
+            "C": "Only works with older Linux kernels",
+            "D": "Relies on user-space proxies for all traffic filtering"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is a common requirement for egress connectivity from Cilium-managed clusters to external networks?",
+        "options": {
+            "A": "Disabling all network policies",
+            "B": "Configuring appropriate egress policies and possibly NAT",
+            "C": "Using only Cluster Mesh for external access",
+            "D": "Egress is not supported in Cilium"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How can Cilium-managed clusters connect to external networks using BGP?",
+        "options": {
+            "A": "By using Cilium Agent as a BGP speaker to advertise cluster IPs",
+            "B": "By disabling eBPF and using iptables for BGP routing",
+            "C": "BGP is not supported in Cilium",
+            "D": "By relying on Kubernetes' built-in BGP controller"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Does Cilium support the Kubernetes Network Policy API?",
+        "options": {
+            "A": "No, Cilium only uses its own CiliumNetworkPolicy CRD",
+            "B": "Yes, as a subset, with CiliumNetworkPolicy extending it",
+            "C": "Yes, but only for Layer 7 policies",
+            "D": "No, Kubernetes Network Policies are ignored by Cilium"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the primary use of mTLS in Cilium Service Mesh?",
+        "options": {
+            "A": "Authenticating users to the Kubernetes API",
+            "B": "Encrypting and authenticating service-to-service communication",
+            "C": "Securing Hubble's UI access",
+            "D": "Encrypting etcd data for Cilium identities"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How are Cilium identities propagated across nodes in a cluster?",
+        "options": {
+            "A": "Via Kubernetes Secrets synced by the Cilium Operator",
+            "B": "Through direct node-to-node SSH connections",
+            "C": "Using Hubble Relay as a central broker",
+            "D": "Identities are not propagated; each node generates its own"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which Cilium CRD is specifically used to define Layer 7 HTTP policies?",
+        "options": {
+            "A": "CiliumL7Policy",
+            "B": "CiliumNetworkPolicy",
+            "C": "CiliumHTTPRoute",
+            "D": "CiliumGatewayPolicy"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What does the 'cilium policy get' command accomplish?",
+        "options": {
+            "A": "Retrieves the status of the Cilium Operator",
+            "B": "Displays active Cilium Network Policies in the cluster",
+            "C": "Exports policies to a YAML file",
+            "D": "Validates policy syntax before application"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the default identity assigned to unlabeled pods in Cilium?",
+        "options": {
+            "A": "An identity with the 'unknown' label",
+            "B": "No identity (denied by default)",
+            "C": "The same identity as the node's host",
+            "D": "Identity ID 0 (reserved for unlabeled)"
+        },
+        "answer": "D"
+    },
+    {
+        "question": "How does Cilium optimize pod-to-pod communication on the same node?",
+        "options": {
+            "A": "By bypassing the eBPF datapath entirely",
+            "B": "Using a direct veth pair between pods with eBPF acceleration",
+            "C": "Routing through the node's default gateway",
+            "D": "Requiring pods on the same node to use host networking"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the purpose of the CiliumNode CRD?",
+        "options": {
+            "A": "Stores node-specific network configuration like IP ranges",
+            "B": "Replaces the Kubernetes Node object",
+            "C": "Defines which nodes run the Cilium Operator",
+            "D": "Monitors node health for auto-scaling"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which Hubble component aggregates observability data from multiple nodes?",
+        "options": {
+            "A": "Hubble Agent",
+            "B": "Hubble Relay",
+            "C": "Hubble UI",
+            "D": "Hubble Operator"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is required to enable mTLS in Cilium Service Mesh?",
+        "options": {
+            "A": "A third-party certificate authority (CA) integration",
+            "B": "Cilium's built-in CA or an external CA and mesh configuration",
+            "C": "Disabling eBPF in favor of sidecar proxies",
+            "D": "Kubernetes Secrets containing TLS keys for each pod"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium integrate with Kubernetes Services for load balancing?",
+        "options": {
+            "A": "Replaces kube-proxy with eBPF-based service handling",
+            "B": "Relies exclusively on kube-proxy for all service routing",
+            "C": "Requires external load balancers for all service types",
+            "D": "Only supports NodePort services, not ClusterIP"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the default maximum number of unique identities Cilium can manage?",
+        "options": {
+            "A": "1,024",
+            "B": "65,536",
+            "C": "16,384",
+            "D": "Unlimited"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which command is used to apply a CiliumNetworkPolicy YAML file?",
+        "options": {
+            "A": "cilium policy apply -f policy.yaml",
+            "B": "kubectl apply -f policy.yaml",
+            "C": "cilium apply policy -f policy.yaml",
+            "D": "hubble policy apply -f policy.yaml"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the role of the Cilium API server?",
+        "options": {
+            "A": "Serves as a proxy for the Kubernetes API server",
+            "B": "Exposes Cilium-specific metrics and configuration endpoints",
+            "C": "Manages eBPF program compilation",
+            "D": "Cilium does not have an API server"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium handle external IPs assigned to Kubernetes Services?",
+        "options": {
+            "A": "Routes traffic via eBPF to the service's backend pods",
+            "B": "Requires manual iptables rules to forward external IPs",
+            "C": "Only supports external IPs for LoadBalancer services, not NodePort",
+            "D": "External IPs are ignored by Cilium's datapath"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the purpose of 'cilium policy trace'?",
+        "options": {
+            "A": "Debug why a specific traffic flow is allowed/denied by policies",
+            "B": "Trace policy propagation across nodes",
+            "C": "Monitor policy changes over time",
+            "D": "Generate a visual graph of policy relationships"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which protocol does Hubble use for communication between its components?",
+        "options": {
+            "A": "gRPC",
+            "B": "HTTP/2",
+            "C": "WebSocket",
+            "D": "AMQP"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What happens if a CiliumNetworkPolicy sets 'policyTypes: [\"Ingress\"]'?",
+        "options": {
+            "A": "Only ingress traffic is enforced; egress is allowed by default",
+            "B": "Both ingress and egress are denied (implicit default-deny)",
+            "C": "Ingress is denied by default; egress rules must be defined separately",
+            "D": "The policy is invalid and rejected"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How does Cilium's eBPF datapath interact with the Linux kernel?",
+        "options": {
+            "A": "Replaces the kernel's network stack entirely",
+            "B": "Attaches eBPF programs to kernel hooks (e.g., tc, socket filters)",
+            "C": "Runs in user space, communicating with the kernel via system calls",
+            "D": "Requires a custom Linux kernel patch to function"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the 'cilium bpf' command used for?",
+        "options": {
+            "A": "Building custom eBPF programs for Cilium",
+            "B": "Inspecting or managing eBPF maps and programs loaded by Cilium",
+            "C": "Benchmarking eBPF performance",
+            "D": "Generating BPF bytecode from Cilium policies"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is a 'cluster set' in Cilium Cluster Mesh terminology?",
+        "options": {
+            "A": "A group of clusters sharing the same network policy rules",
+            "B": "A logical grouping of clusters connected via Cluster Mesh",
+            "C": "A backup of cluster state for disaster recovery",
+            "D": "A set of nodes within a single cluster"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium handle DNS-based service discovery for pods?",
+        "options": {
+            "A": "Proxies all DNS requests through Hubble",
+            "B": "Uses eBPF to intercept DNS queries and enforce policy",
+            "C": "Requires CoreDNS to be deployed with Cilium-specific plugins",
+            "D": "DNS is not managed by Cilium; it relies on Kubernetes defaults"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is Cilium's default network policy enforcement mode?",
+        "options": {
+            "A": "Default-deny (all traffic blocked unless allowed)",
+            "B": "Default-allow (all traffic allowed unless blocked)",
+            "C": "Audit mode (log but don't block traffic)",
+            "D": "Policy enforcement is disabled by default"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which component is responsible for generating and managing Cilium identities?",
+        "options": {
+            "A": "Cilium Agent",
+            "B": "Cilium Operator",
+            "C": "Hubble Relay",
+            "D": "Kubernetes API server"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What advantage does Cilium's native service handling have over kube-proxy?",
+        "options": {
+            "A": "Lower latency via eBPF-based routing",
+            "B": "Support for only TCP, reducing complexity",
+            "C": "Dependence on iptables for better compatibility",
+            "D": "No support for session affinity, improving scalability"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How can Hubble metrics be exported to Prometheus?",
+        "options": {
+            "A": "Using Hubble Relay's built-in Prometheus exporter",
+            "B": "Cilium does not support Prometheus integration",
+            "C": "By deploying a separate Prometheus-to-Hubble adapter",
+            "D": "Through the Cilium Operator's metrics endpoint"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "In Cilium terminology, what is an 'endpoint'?",
+        "options": {
+            "A": "A Kubernetes node running the Cilium Agent",
+            "B": "A network interface on a pod managed by Cilium",
+            "C": "A pod or other workload (e.g., VM) with network policy applied",
+            "D": "The Cilium Operator's API endpoint"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "What is required to enable Layer 7 policy enforcement in Cilium?",
+        "options": {
+            "A": "Deploying Envoy sidecars for all pods",
+            "B": "Enabling 'l7-proxy' in Cilium config and using appropriate policy rules",
+            "C": "Disabling eBPF in favor of user-space proxies",
+            "D": "Layer 7 is enabled by default with no additional configuration"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium handle network policies when a pod is deleted?",
+        "options": {
+            "A": "Policies remain in place for 5 minutes to handle stale connections",
+            "B": "Associated policies are immediately removed from the datapath",
+            "C": "Policies are retained until the namespace is deleted",
+            "D": "Cilium does not track pod deletion for policy enforcement"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What does the 'cilium config' command manage?",
+        "options": {
+            "A": "Kubernetes cluster configuration",
+            "B": "Cilium Agent and Operator runtime configuration",
+            "C": "Network policy rules",
+            "D": "Hubble UI settings"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which IPAM mode does Cilium use by default to assign pod IPs in Kubernetes?",
+        "options": {
+            "A": "dhcp",
+            "B": "kubernetes",
+            "C": "static",
+            "D": "cluster-pool"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium enforce network policies on pods using hostNetwork: true?",
+        "options": {
+            "A": "Host network pods are automatically denied all traffic",
+            "B": "Through host endpoints, which apply policies to the node's network stack",
+            "C": "Host network pods bypass Cilium policies entirely",
+            "D": "Policies for host network pods must use node IPs instead of pod labels"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Hubble command filters network flows by a specific pod label (e.g., app=nginx)?",
+        "options": {
+            "A": "hubble observe --filter 'k8s.app=nginx'",
+            "B": "hubble get flows --label app=nginx",
+            "C": "hubble observe --label 'k8s:app=nginx'",
+            "D": "hubble filter flows --pod-label app=nginx"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "What is the effect of setting 'priority: 100' in a CiliumNetworkPolicy?",
+        "options": {
+            "A": "The policy is applied only after all lower-priority (higher number) policies",
+            "B": "The policy takes precedence over policies with lower priority numbers",
+            "C": "Priority is ignored; Cilium uses first-match logic",
+            "D": "The policy is disabled until priority is set to 0"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which eBPF hook does Cilium primarily use for Layer 3/4 traffic filtering on Linux nodes?",
+        "options": {
+            "A": "XDP (eXpress Data Path)",
+            "B": "tc (traffic control) clsact",
+            "C": "kprobe on socket() syscall",
+            "D": "tracepoint for TCP handshake"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the default MTU (Maximum Transmission Unit) used by Cilium for pod networks?",
+        "options": {
+            "A": "1500",
+            "B": "1450",
+            "C": "9000",
+            "D": "1400"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium handle IPv6 connectivity for pods?",
+        "options": {
+            "A": "Cilium does not support IPv6; only IPv4 is allowed",
+            "B": "IPv6 is supported alongside IPv4 (dual-stack) with proper configuration",
+            "C": "IPv6 requires a separate Cilium deployment for each protocol",
+            "D": "IPv6 is enabled by default, replacing IPv4"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the purpose of the 'cilium hubble port-forward' command?",
+        "options": {
+            "A": "Forward traffic from a pod to Hubble Relay",
+            "B": "Expose the Hubble UI on a local port for browser access",
+            "C": "Redirect Hubble metrics to a Prometheus instance",
+            "D": "Sync Hubble data between clusters in a Cluster Mesh"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium component is responsible for leader election in multi-operator deployments?",
+        "options": {
+            "A": "Cilium Agent",
+            "B": "Cilium Operator",
+            "C": "Hubble Relay",
+            "D": "IPAM Controller"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium enforce policies for DNS queries from pods?",
+        "options": {
+            "A": "By intercepting DNS traffic with eBPF and matching against policy rules",
+            "B": "Requiring pods to use a Cilium-managed DNS server",
+            "C": "Through Kubernetes DNS policies, not Cilium policies",
+            "D": "DNS is always allowed; policies cannot restrict it"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is a key feature of Cilium's handling of headless Kubernetes Services?",
+        "options": {
+            "A": "Headless services are not supported and must use ClusterIP instead",
+            "B": "Cilium resolves headless services to pod IPs directly via eBPF",
+            "C": "Headless services require a sidecar proxy for load balancing",
+            "D": "Cilium uses kube-proxy for headless services, bypassing eBPF"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which metric type is NOT typically exposed by Hubble to Prometheus?",
+        "options": {
+            "A": "Number of allowed/denied network flows",
+            "B": "Latency between pod-to-pod communication",
+            "C": "Kubernetes API server response time",
+            "D": "Policy evaluation duration"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "What happens to Cilium identities when a pod's labels are updated?",
+        "options": {
+            "A": "The pod retains its original identity until restarted",
+            "B": "Cilium Operator generates a new identity and updates the pod's policy enforcement",
+            "C": "Identities are immutable; label changes are ignored",
+            "D": "The pod is assigned the default 'unknown' identity"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium integrate with cloud providers (e.g., AWS, GCP) for LoadBalancer services?",
+        "options": {
+            "A": "Cilium replaces cloud load balancers with eBPF-based load balancing",
+            "B": "Cilium works with cloud providers to advertise service endpoints to their load balancers",
+            "C": "Cloud load balancers are unsupported; Cilium requires MetalLB",
+            "D": "Cilium uses the cloud provider's API to create load balancers but does not manage backend pods"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the purpose of the 'cilium policy validate' command?",
+        "options": {
+            "A": "Check if a policy YAML file has valid syntax and references existing resources",
+            "B": "Test policy enforcement by simulating traffic flows",
+            "C": "Ensure policies are compatible with the current Cilium version",
+            "D": "Compare policies across multiple clusters in a Cluster Mesh"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which Hubble resource type represents a single packet exchange between two endpoints?",
+        "options": {
+            "A": "Event",
+            "B": "Flow",
+            "C": "Trace",
+            "D": "Metric"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium handle node port services (type: NodePort)?",
+        "options": {
+            "A": "Relies on kube-proxy to forward node port traffic to pods",
+            "B": "Uses eBPF to directly route node port traffic to backend pods, bypassing kube-proxy",
+            "C": "Node ports are disabled by default in Cilium",
+            "D": "Requires a dedicated Cilium NodePort controller deployment"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the default logging level for the Cilium Agent?",
+        "options": {
+            "A": "debug",
+            "B": "info",
+            "C": "warn",
+            "D": "error"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium feature allows defining exceptions to default-deny policies?",
+        "options": {
+            "A": "Policy whitelists",
+            "B": "Exception rules in CiliumNetworkPolicy",
+            "C": "Allow-all policies with lower priority",
+            "D": "Cilium does not support exceptions; policies must be rewritten"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium ensure eBPF programs are compatible with the host Linux kernel?",
+        "options": {
+            "A": "Requires a specific kernel version (5.4+) and compiles eBPF programs at runtime",
+            "B": "Ships pre-compiled eBPF programs for all kernel versions",
+            "C": "Uses a kernel module to emulate missing eBPF features",
+            "D": "Cilium eBPF programs are kernel-agnostic and work on any version"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the role of the 'hubble-peer' service in a Cilium deployment?",
+        "options": {
+            "A": "Synchronizes Hubble data between nodes",
+            "B": "Acts as a load balancer for Hubble Relay instances",
+            "C": "Provides DNS resolution for Hubble components",
+            "D": "Cilium does not include a 'hubble-peer' service"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which Cilium configuration option enables Layer 7 HTTP filtering by default?",
+        "options": {
+            "A": "l7-proxy: true",
+            "B": "enable-http: yes",
+            "C": "layer7-filter: enabled",
+            "D": "http-policy: allow"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How does Cilium handle traffic between pods in different namespaces by default?",
+        "options": {
+            "A": "Allowed, unless restricted by a network policy",
+            "B": "Denied, requiring explicit policies to allow cross-namespace traffic",
+            "C": "Allowed only if namespaces share the same labels",
+            "D": "Routed through the Cilium Operator for inspection"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the purpose of the 'cilium node update' command?",
+        "options": {
+            "A": "Update the Cilium Agent version on a specific node",
+            "B": "Modify CiliumNode CRD configuration (e.g., IP ranges) for a node",
+            "C": "Restart the Cilium Agent on a node",
+            "D": "Remove a node from Cilium's cluster mesh"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium component generates the 'identity allocation' events logged in Hubble?",
+        "options": {
+            "A": "Cilium Agent",
+            "B": "Cilium Operator",
+            "C": "Hubble Relay",
+            "D": "IPAM Controller"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium's service mesh handle retries for failed service-to-service requests?",
+        "options": {
+            "A": "Retries are enabled by default with 3 attempts",
+            "B": "Retries must be configured via CiliumNetworkPolicy 'retry' rules",
+            "C": "Retries are managed by eBPF without user configuration",
+            "D": "Cilium service mesh does not support retries; requires application-level logic"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the effect of setting 'hubble.relay.samplingRate: 0.1' in Cilium's configuration?",
+        "options": {
+            "A": "10% of network flows are sampled and recorded by Hubble",
+            "B": "Hubble Relay retains 10% of its memory for flow storage",
+            "C": "10% of Hubble metrics are exported to Prometheus",
+            "D": "Sampling is disabled; all flows are recorded"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which Cilium feature allows pods to communicate with external services using a fixed source IP?",
+        "options": {
+            "A": "eBPF NAT",
+            "B": "NodePort SNAT",
+            "C": "ClusterIP masquerading",
+            "D": "Egress gateway"
+        },
+        "answer": "D"
+    },
+    {
+        "question": "What is the default TTL (Time to Live) for Cilium identities?",
+        "options": {
+            "A": "1 hour",
+            "B": "24 hours",
+            "C": "Identities do not expire",
+            "D": "30 minutes"
+        },
+        "answer": "C"
+    },
+    {
+        "question": "How does Cilium ensure network policies are applied consistently across all nodes in a cluster?",
+        "options": {
+            "A": "Cilium Operator pushes policies to each Cilium Agent via gRPC",
+            "B": "Policies are stored in etcd and pulled by each Cilium Agent",
+            "C": "Policies are compiled into eBPF programs and distributed via Kubernetes Secrets",
+            "D": "Each node generates its own policies based on local pod labels"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the purpose of the CiliumEgressGateway CRD?",
+        "options": {
+            "A": "To manage ingress traffic from external networks",
+            "B": "To control pod egress traffic using a fixed source IP for external services",
+            "C": "To encrypt all egress traffic with TLS",
+            "D": "To block egress traffic to specific IP ranges by default"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium integrate with WireGuard for network encryption?",
+        "options": {
+            "A": "WireGuard encrypts only control plane communication between Cilium Agents",
+            "B": "WireGuard is used to encrypt pod-to-pod traffic across nodes in overlay mode",
+            "C": "Cilium does not support WireGuard; encryption requires mTLS",
+            "D": "WireGuard replaces eBPF for datapath processing in encrypted clusters"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium CLI command is used to upgrade the Cilium deployment to a specific version?",
+        "options": {
+            "A": "cilium upgrade --version <version>",
+            "B": "cilium update --image <image>",
+            "C": "kubectl set image daemonset/cilium cilium-agent=<image>",
+            "D": "cilium deploy --upgrade <version>"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the role of the 'cilium-operator-cilium' deployment in a Cilium cluster?",
+        "options": {
+            "A": "It replaces the Kubernetes operator pattern for Cilium resources",
+            "B": "It manages cluster-wide operations like identity allocation and IPAM for Cilium",
+            "C": "It acts as a proxy between Cilium Agents and the Kubernetes API",
+            "D": "It is a legacy component replaced by the Cilium Agent in recent versions"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium handle network policies for StatefulSet pods with stable network identities?",
+        "options": {
+            "A": "StatefulSet pods require static IPs to maintain policy consistency",
+            "B": "Policies use StatefulSet labels, ensuring consistency across pod restarts",
+            "C": "StatefulSet pods bypass Cilium policies due to their stable names",
+            "D": "A dedicated CiliumStatefulSetPolicy CRD is required"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which eBPF map type does Cilium primarily use to store identity-to-IP mappings?",
+        "options": {
+            "A": "Hash map",
+            "B": "Array map",
+            "C": "LRU hash map",
+            "D": "Per-CPU array map"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the effect of enabling 'policyAuditMode' in Cilium?",
+        "options": {
+            "A": "Policies are disabled, and all traffic is allowed",
+            "B": "Policy violations are logged but not blocked",
+            "C": "Policies are enforced only on ingress traffic",
+            "D": "Audit logs are sent to a third-party SIEM instead of Hubble"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium support gRPC-based Layer 7 network policies?",
+        "options": {
+            "A": "By using eBPF to parse gRPC headers and match against service/method names",
+            "B": "Requires Envoy sidecars to inspect gRPC traffic",
+            "C": "gRPC is not supported; only HTTP/1.1 is allowed",
+            "D": "Through a dedicated CiliumGRPCPolicy CRD"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the default storage backend for Hubble flow data?",
+        "options": {
+            "A": "Persistent volumes (PVCs) for long-term storage",
+            "B": "In-memory ring buffers with no persistence",
+            "C": "etcd alongside Cilium identities",
+            "D": "A dedicated Hubble database instance"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium configuration option enables strict mode for identity validation?",
+        "options": {
+            "A": "identityStrict: true",
+            "B": "strictIdentityValidation: yes",
+            "C": "enforceIdentityCheck: true",
+            "D": "identityValidationMode: strict"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How does Cilium handle pod-to-pod communication when a node loses connectivity to the Kubernetes API?",
+        "options": {
+            "A": "All traffic is blocked until API connectivity is restored",
+            "B": "Existing policies continue to be enforced using cached identities",
+            "C": "Pods are restarted to re-establish network rules",
+            "D": "Cilium falls back to default-deny mode"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the purpose of the 'hubble observe --since 5m' command?",
+        "options": {
+            "A": "Display flows from the last 5 minutes",
+            "B": "Sample 5% of flows for observation",
+            "C": "Observe traffic to/from pods with the 'since=5m' label",
+            "D": "Limit observation to 5 minutes, then exit"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "Which Cilium feature allows policies to reference external CIDRs by name (e.g., 'allowlist: cloud-storage')?",
+        "options": {
+            "A": "CIDR aliases via CiliumCIDRAlias CRD",
+            "B": "External CIDR maps in eBPF",
+            "C": "DNS-based CIDR resolution",
+            "D": "Cilium does not support named CIDRs; raw IP ranges are required"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How does Cilium's service mesh handle circuit breaking for unhealthy services?",
+        "options": {
+            "A": "Circuit breaking is enabled by default with 5 consecutive failures",
+            "B": "Configured via CiliumNetworkPolicy with 'circuitBreaker' rules",
+            "C": "Requires integration with Istio for circuit breaking capabilities",
+            "D": "Cilium service mesh does not support circuit breaking"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the minimum Linux kernel version required for Cilium's full eBPF functionality?",
+        "options": {
+            "A": "4.19",
+            "B": "5.4",
+            "C": "5.10",
+            "D": "6.1"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium component is responsible for syncing identities between clusters in a Cluster Mesh?",
+        "options": {
+            "A": "Cilium Agent",
+            "B": "Cluster Mesh Controller",
+            "C": "Hubble Relay",
+            "D": "Cilium Operator"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium handle network namespaces created by non-Kubernetes workloads (e.g., Docker containers)?",
+        "options": {
+            "A": "Non-Kubernetes namespaces are ignored by Cilium",
+            "B": "Cilium can manage them using 'cilium endpoint add' for policy enforcement",
+            "C": "They are automatically assigned the default identity (ID 0)",
+            "D": "Requires a separate Cilium deployment for non-Kubernetes workloads"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the purpose of the 'cilium hubble metrics' command?",
+        "options": {
+            "A": "Display Hubble's resource usage metrics",
+            "B": "List available Hubble metrics (e.g., drop counts, flow rates)",
+            "C": "Export Hubble metrics to a CSV file",
+            "D": "Configure which metrics Hubble collects"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium policy field specifies the maximum number of concurrent connections allowed from a pod?",
+        "options": {
+            "A": "connectionLimits",
+            "B": "maxConnections",
+            "C": "concurrentConnections",
+            "D": "connectionThrottle"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How does Cilium ensure that eBPF programs are not modified after loading?",
+        "options": {
+            "A": "eBPF programs are signed with a private key",
+            "B": "Kernel verifier checks program integrity at load time",
+            "C": "Cilium Agent revalidates programs every 5 minutes",
+            "D": "eBPF programs are read-only once loaded"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the effect of setting 'ipam.operator.clusterPoolIPv4PodCIDRList' in Cilium's configuration?",
+        "options": {
+            "A": "Defines static IP ranges for pods across the cluster",
+            "B": "Enables DHCP-based IP allocation for pods",
+            "C": "Restricts pods to use IPv4 only, disabling IPv6",
+            "D": "Specifies IP ranges for the Kubernetes cluster pool IPAM mode"
+        },
+        "answer": "D"
+    },
+    {
+        "question": "Which Hubble filter would display only denied network flows?",
+        "options": {
+            "A": "--filter 'Verdict:DENY'",
+            "B": "--denied",
+            "C": "--filter 'action=block'",
+            "D": "--only-denied"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How does Cilium handle pod anti-affinity rules in relation to network policies?",
+        "options": {
+            "A": "Anti-affinity rules are ignored; policies apply regardless of pod placement",
+            "B": "Cilium modifies policies to account for anti-affinity placement",
+            "C": "Policies are automatically relaxed for pods with anti-affinity",
+            "D": "Anti-affinity requires a dedicated policy type"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the purpose of the 'cilium status --verbose' command?",
+        "options": {
+            "A": "Display detailed debug logs from the Cilium Agent",
+            "B": "Show extended status including eBPF map counts and policy statistics",
+            "C": "Verify connectivity to all nodes in verbose mode",
+            "D": "Output status in JSON format for machine parsing"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "Which Cilium feature allows tracking of DNS responses to dynamically update network policies?",
+        "options": {
+            "A": "DNS-aware policy enforcement",
+            "B": "Dynamic CIDR updates",
+            "C": "DNS proxying",
+            "D": "Hostname-based IPAM"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "How does Cilium's service mesh handle traffic splitting (A/B testing) between service versions?",
+        "options": {
+            "A": "Via CiliumNetworkPolicy with 'trafficSplit' rules",
+            "B": "Using the Kubernetes ServiceSplit API",
+            "C": "Requires integration with a separate service mesh like Linkerd",
+            "D": "Cilium service mesh does not support traffic splitting"
+        },
+        "answer": "A"
+    },
+    {
+        "question": "What is the default interval at which Cilium Agent synchronizes policy rules with the Kubernetes API?",
+        "options": {
+            "A": "10 seconds",
+            "B": "30 seconds",
+            "C": "1 minute",
+            "D": "Real-time via watch events"
+        },
+        "answer": "D"
+    },
+    {
+        "question": "Which Cilium component generates 'policy-reload' events in Hubble?",
+        "options": {
+            "A": "Cilium Operator",
+            "B": "Cilium Agent",
+            "C": "Hubble Relay",
+            "D": "IPAM Controller"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "How does Cilium support Windows nodes in a Kubernetes cluster?",
+        "options": {
+            "A": "Full support with the same Cilium Agent as Linux",
+            "B": "Experimental support using a Windows-specific Cilium Agent",
+            "C": "Windows nodes are unsupported; only Linux is allowed",
+            "D": "Windows nodes use kube-proxy instead of Cilium"
+        },
+        "answer": "B"
+    },
+    {
+        "question": "What is the purpose of the 'cilium bpf ct list' command?",
+        "options": {
+            "A": "List all eBPF programs loaded by Cilium",
+            "B": "Display active connection tracking entries in eBPF maps",
+            "C": "Check the status of Cilium's BPF compiler",
+            "D": "List BPF filesystem mounts on the node"
+        },
+        "answer": "B"
+    }
+]
